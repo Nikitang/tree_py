@@ -1,5 +1,3 @@
-# tests/test_bst.py
-
 import pytest
 from bst import BinarySearchTree
 
